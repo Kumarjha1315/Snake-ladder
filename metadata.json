@@ -1,0 +1,6 @@
+{
+  "name": "Snakes & Ladders: Procedural Local & AI Edition",
+  "description": "A procedural Snakes & Ladders board game with 5 animal biome themes, local pass-and-play & AI bots, interactive Play Guide, and local career analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
